@@ -1,0 +1,10 @@
+*   If the application contains the prescribed items, which include: a brief research note, curriculum vitae, preferred location of internship along with two writing samples, respond with an email confirming receipt of the application;
+*   If the application does not contain any of these items, remind the applicant that their application is incomplete and will not be processed until missing items have been submitted;
+*   If you believe that the submitted writing sample may be better analysed by a colleague, forward it to them;
+*   If the preferred location of internship mentioned in the application, for some reason, cannot accommodate interns (e.g., due to limited space or other conditions), arrangements may be made to accommodate the applicant in the other office — provided that the applicant has no objections travel — and that a supervisor has given approval of the same;
+*   In some cases (i.e. cases where the application is for a long-term internship) a telephonic or in-person interview, and discussion with a supervisor may be required prior to a decision being made on the application;
+*   All acceptance emails must include a link to the updated internship guidelines;
+*   All acceptance emails must include the contact details of the person(s) responsible for managing the internship programmes, immediate supervisor (if already assigned), as well as the administrators for both the Bangalore and Delhi office;
+*   All applications (and their respective statuses) must be properly reflected in the Internship Tracker document.
+*   Accepted interns must be welcomed in accordance with the  "Welcoming an Employee or Intern" SOP ([https://github.com/Barkwhip/CIS-Wiki/wiki/SOP:-Welcoming-an-Employee-or-Intern](https://github.com/Barkwhip/CIS-Wiki/wiki/SOP:-Welcoming-an-Employee-or-Intern))
+*   Interns must receive a farewell in accordance with the “Exit Process SOP” ([https://github.com/Barkwhip/CIS-Wiki/wiki/SOP:-Exit-Process](https://github.com/Barkwhip/CIS-Wiki/wiki/SOP:-Exit-Process))
