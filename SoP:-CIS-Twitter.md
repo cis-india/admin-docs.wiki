@@ -15,7 +15,7 @@
     5. Blog content
     6. Generating publicity for CIS events
 2. **Do**
-    1. Use discretion for **RTs**. For example, if an individual / organization in CIS’ professional networks tweets about their work, this can be RT’d, but refrain from RT-ing unrelated / irrelevant personal posts.
+    1. Use discretion for **RTs**. For example, if an individual / organization in CIS’ professional networks tweets about their work, this can be RT’d, but refrain from RT-ing unrelated / irrelevant personal posts. Also be sure to mention that retweets are not endorsements.
     8. Respond to **Twitter mentions** of CIS and employees by other accounts in a timely constructive manner.
 3. **Do not** 
     1. Tweet posts  targeting specific individuals, groups, ideologies unless they directly relate to CIS research outputs
