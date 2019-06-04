@@ -133,3 +133,10 @@ The programme director will have a one-on-one session with the new employee to e
 *   Brief on internal policies, processes and norms
 
 For interns as well, an orientation talk on the principles and objectives of the organisation will be held by the programme director. 
+
+
+**Preferred Working Hours**
+Every employee/intern is required to indicate their preferred work timings covering an aggregate of 8 hours and adhere to the timings indicated.
+
+**Acknowledgement and Acceptance of Workplace Policy**
+Every Intern/Employee is required to read, acknowledge and sign an undertaking of the anti-sexual harassment policy, and any other undertakings as necessary upon joining.
