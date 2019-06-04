@@ -136,7 +136,9 @@ For interns as well, an orientation talk on the principles and objectives of the
 
 
 **Preferred Working Hours**
+
 Every employee/intern is required to indicate their preferred work timings covering an aggregate of 8 hours and adhere to the timings indicated.
 
 **Acknowledgement and Acceptance of Workplace Policy**
+
 Every Intern/Employee is required to read, acknowledge and sign an undertaking of the anti-sexual harassment policy, and any other undertakings as necessary upon joining.
