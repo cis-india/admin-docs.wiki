@@ -1,13 +1,3 @@
-## Unclaimed SOPs
-1. Televised Debate SOP:
-1. Printer Setup SOP:
-1. Twitter and Tweetdeck SOP:
-1. Methodology Writing SOP:
-1. Organising/Holding Finance/Admin Meeting SOP:
-1. Budgeting (connected to Proposal writing SOP - see below)
-1. Snake Training SOP: (an intern)
-
-
 ## Completed/In Progress SOPs
 1. Welcome SOP: Saumyaa (Uploaded)
 1. Exit SOP: Saumyaa (Uploaded)
@@ -33,3 +23,10 @@
 1. Internal Review of Research Outputs SOP: Saumyaa (WIP Deadline ___)
 1. Update CIS Info Memo: Shweta (WIP Deadline ___)
 1. Staff Manual Verification: Pranav (WIP)
+1. Televised Debate SOP:
+1. Printer Setup SOP:
+1. Twitter and Tweetdeck SOP:
+1. Methodology Writing SOP:
+1. Organising/Holding Finance/Admin Meeting SOP:
+1. Budgeting (connected to Proposal writing SOP - see below)
+1. Snake Training SOP: (an intern)
