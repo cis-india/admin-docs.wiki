@@ -20,5 +20,5 @@
 1. Regulatory Theory SOP (possibly also Feminist Research Methodology): Akriti (Uploaded - recorded previous deadline 1st January)
 1. Organising/Holding Staff Meeting SOP: Shweta (Complete, Uploaded)
 1. Using the CIS Twitter SOP: Radhika (Complete, Uploaded)
-1. Staff Manual Verification: Pranav (WIP)
+1. Staff Manual Verification: Pranav (Complete)
 
