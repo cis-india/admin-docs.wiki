@@ -18,9 +18,7 @@
 1. Internship Supervision SOP: Karan (Complete, Awaiting Comments and Publishing, 27 March)
 1. Fundraising Tracker: Ambika (Ongoing)
 1. Regulatory Theory SOP (possibly also Feminist Research Methodology): Akriti (Uploaded - recorded previous deadline 1st January)
-1. Organising/Holding Staff Meeting SOP: Shweta (Complete, Awaiting Comments and Publishing, Deadline: 9th May)
-1. Using the CIS Twitter SOP: Radhika (Awaiting Comments and Publishing)
-1. Internal Review of Research Outputs SOP: Saumyaa (WIP Deadline ___)
-1. Update CIS Info Memo: Shweta (WIP Deadline ___)
+1. Organising/Holding Staff Meeting SOP: Shweta (Complete, Uploaded)
+1. Using the CIS Twitter SOP: Radhika (Complete, Uploaded)
 1. Staff Manual Verification: Pranav (WIP)
 
