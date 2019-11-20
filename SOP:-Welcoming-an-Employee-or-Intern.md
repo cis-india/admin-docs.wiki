@@ -3,7 +3,9 @@ After the acceptance of the offer letter by a candidate, the process listed belo
 
 **Administrative Processes**
 
-The administrator will guide the new employee/ intern to fill out the forms required and as applicable for administrative purposes. New employees will be handed the employee manual.  
+The administrator will guide the new employee/ intern to fill out the forms required and as applicable for administrative purposes. New employees will be handed the employee manual.
+
+The immediate supervisor of the new intern/employee will introduce the new intern/employee on core on their first day.
 
 **Office Tour**
 
