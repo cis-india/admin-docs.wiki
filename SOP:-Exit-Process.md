@@ -44,9 +44,9 @@ The administrator and concerned project head will ensure that access to the foll
 *   CIS website publish/edit access
 *   CIS social media
 
-**Farewell Lunch**
+**Farewell**
 
-The project head will organise a farewell lunch for the employee exiting the organisation. 
+The project head will organise a farewell lunch for the employee exiting the organisation. The supervisor of the employee leaving the organisation should also send an email to core with the information and thanking the colleague for their service.
 
 **Setting the day**
 
