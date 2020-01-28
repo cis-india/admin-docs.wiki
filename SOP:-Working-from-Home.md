@@ -1,7 +1,7 @@
 # Preliminary Clarifications
 1. Working from home is not a substitute for sick leave. If an employee is unwell, they are expected not to work, and instead focus completely on rest and recovery.
 2. Generally, working from the office is preferred to working from home. However, the fact that staff members are choosing to work from home should not be held against them. All reasonable accommodations should be made so that the staff members working from home can participate in meetings and discussions remotely.
-3. This SOP is not applicable in exceptional circumstances (bandhs, state imposition of curfews, etc.) wherein managers/directors/office administrators have advised/directed staff members to work from home
+3. This SOP is not applicable in exceptional circumstances (bandhs, state imposition of curfews, etc.) wherein managers/directors/office administrators have advised/directed staff members to work from home.
 4. The SOP is only applicable for one day per week for a staff member. For subsequent days staff members intend to work from home, they must seek their supervisor’s permission (rather than a simple notice to them as the policy requires) and then follow the steps laid out below.
 
 # Standard Operating Procedure
