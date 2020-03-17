@@ -1,17 +1,9 @@
 
 **Scope**
 
-Please follow the guidelines in the document if you intend to publish an output on the CIS website. This SOP restricts itself to outputs for which the CIS website is the first venue of publication. This includes blogposts, policy briefs, policy submissions, white papers, research papers, and other such items.
+Please follow the guidelines in the document if you intend to publish an output on the CIS website. This SOP restricts itself to outputs for which the CIS website is the first venue of publication. This includes blogposts, policy briefs, policy submissions, white papers, research papers, and other such authored publications.
 
-In case you have
-
-
-
-*   been quoted in a newspaper/magazine article, or
-*   authored an article for a newspaper/magazine, or
-*   authored a paper in a journal/book chapter/book, etc.,
-
-please send a link to the output to Prasad <[prasad@cis-india.org](mailto:prasad@cis-india.org)> and request that it be posted on the CIS website appropriately.
+In case you have been quoted in a newspaper/magazine article, please send an email to staff@cis-india.org
 
 **Before publishing**
 
@@ -34,7 +26,7 @@ To publish on the CIS [website](https://cis-india.org/),
 1. Log in to the [editors site](http://editors.cis-india.org/login_form).
 2. All publications on the CIS website are categorized as blog posts. Add a new blog post by navigating to Vertical → "Blog" → Add new…" → "Blog entry".
 3. For the "Title" field, use a short and succinct title for the output. For documents which are a response  to a request-for-comments, please make sure that the name of the body soliciting the comments, and the name of the consultation window appears in the title.
-4. The "Body Text" section is a WYSIWYG editor.
+4. The "Body Text" section is a [WYSIWYG editor](https://whatis.techtarget.com/definition/WYSIWYG-what-you-see-is-what-you-get).
     1. For documents which are 2-5 pages of content, reproduce the entire text in the 'Body Text' area. Additionally, you may upload a PDF file (see Step 6) of the document.
     2. For longer documents, you can enter an executive summary of the document in the "Body Text", and upload a PDF file (see Step 6) of the document and link to it in the post.
 
