@@ -32,9 +32,10 @@ To publish on the CIS [website](https://cis-india.org/),
 
     Preformatted styles available for normal text, headings, subheadings, pull quotes, etc. Please restrict yourself to those styles for consistency across posts. Please also ensure that the "Body Text" section clearly states the authors, contributors and editors of the output.
 
-5. Currently, you may only be able to upload a PDF file to the CIS server if you have access to the Zope server. Otherwise, the PDF file will have to be hosted elsewhere. After uploading the file, insert a hyperlink to the file in the body with accompanying text. You can also use [Internet Archive](http://internetarchive.org) to host media files, and link to them in the blogpost.
+5. To add PDF (or other) files, you may upload the file to the CIS server by navigating to Vertical → Add new…" → "File". Do not navigate to "Blog Entry" for this. After uploading the file, insert a internal link to the file in the body with accompanying text in the blogpost.
+
 6. Switch to the "Categorization" tab, and add tags for the post, including the vertical, type of research output (policy brief, issue paper, literature review, press release, etc.), and terms relevant to the area of work.
-7. Switch to the "Creators" tab, and add the username of each author (as registered on the CIS website) per line.
+7. Switch to the "Creators" tab, and add the username of the author (as registered on the CIS website) in case of a single author. For multiple authors, enter the full names of each author manually in the Creators tab.
 8. Click "Save". Switch to the "View" tab; if it looks good to go, click "State" in the green panel, and click "Publish" to publish the item on the website.
 
 **After publishing**
@@ -45,4 +46,4 @@ A tweet will be auto-posted from the @cis_india account after a post is publicly
 
 **Additional notes**
 
-In the exceptional circumstances that you are unable to directly upload the output to the website, please share it with Prasad <[prasad@cis-india.org](mailto:prasad@cis-india.org)> in both PDF and text-editable formats (.odt/.docx).
+In the exceptional circumstances that you are unable to directly upload the output to the website, or if there are other problems, please inform Gurshabad <[gurshabad@cis-india.org](mailto:gurshabad@cis-india.org)>, or Pranav <[pranav@cis-india.org](mailto:pranav@cis-india.org)>.
