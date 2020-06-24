@@ -5,9 +5,7 @@ In the event of an employee exiting an organisation, the following process shoul
 
 **Resignation/Termination letter** 
 
-If the person is a full-time employee, they must send a resignation letter must to the finance and management groups. It the person is a consultant and the consultancy agreement is being terminated before the period set out in the agreement, the consultant or project manager must send a termination letter to the finance and management groups.
-
-If needed, template emails for resignation/termination can be requested from Ajoy.
+If the person is a full-time employee, they must send a resignation letter to the finance and management groups. If the person is a consultant and the consultancy agreement is being terminated before the period set out in the agreement, the consultant or project manager must send a termination letter to the finance and management groups.
 
 
 **Exit Interview** 
