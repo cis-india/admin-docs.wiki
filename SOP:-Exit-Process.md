@@ -3,6 +3,13 @@
 
 In the event of an employee exiting an organisation, the following process should be ensured by the project head.
 
+**Resignation/Termination letter** 
+
+If the person is a full-time employee, they must send a resignation letter must to the finance and management groups. It the person is a consultant and the consultancy agreement is being terminated before the period set out in the agreement, the consultant or project manager must send a termination letter to the finance and management groups.
+
+If needed, template emails for resignation/termination can be requested from Ajoy.
+
+
 **Exit Interview** 
 
 An exit questionnaire will be provided to the exiting employee by the administrator. On completing the questionnaire, the exiting employee will bring this to the exit interview. The exit interview will be conducted by the project head or the administrator, prior to the last working day of the exiting employee. The purpose of the exit interview is to provide the employee with the opportunity to express their reasons for leaving (if applicable) and opinions regarding benefits, wages, management style and other issues they may wish to communicate. Information collected during this process shall be kept confidential by the project head or administrator. 
