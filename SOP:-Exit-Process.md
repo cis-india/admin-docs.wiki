@@ -179,7 +179,9 @@ The project head or immediate supervisor will sign the bill for the sweet/ cake 
 ### Resignation letter
 
 To, 
+
 The Executive Director
+
 Centre for Internet and Society
 
 Dear (ED's name),
@@ -189,14 +191,19 @@ Please accept the letter as my formal resignation from (Position name) at Centre
 Please let me know how I can be of help during the transition period. I wish you and the organisation the my best for the future.
 
 Sincerely,
+
 (Signature)
+
 (Name)
 
 ### Termination letter
 
-Dated:
+Date:
+
 To
+
 (Employee/Consultant name)
+
 Address
 
 Your employment/consultant with Centre for Internet and Society (CIS) is terminated from (Effective date).
@@ -208,6 +215,8 @@ Your final settlement will be issued on or before (date).
 Thank you for your service to CIS, and all the best for your future.
 
 Regards
+
 (Signature)
+
 (Name and Title)
 
