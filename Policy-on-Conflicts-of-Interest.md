@@ -1,3 +1,5 @@
+(Under consultation)
+
 CIS is committed to conducting business in a manner that ensures Staff Members’ business judgment and decision making is not influenced by undue personal interests. Staff members includes employees and long term consultants of CIS at any given point of time. When Staff Members’ personal interests either influence, have the potential to influence, or are perceived to influence their decision making at CIS, a conflict of interest situation results. This Policy explains the relevant principles and rules for preventing or managing conflicts of interest, and how such principles and rules are to be implemented.
 
 ## Defining conflicts
