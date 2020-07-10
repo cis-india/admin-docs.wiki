@@ -62,3 +62,4 @@
 2. The Appraisee should comment on how the goals and expectations set correlated with the Parameters below. The Appraisee should also comment on any possible lack of clarity in setting of goals and expectations and if that fed into their overall performance.
 3. After completing the self-appraisal, Appraisees shall separately share the filled out interim appraisal form with each appraiser.
 
+Parameters and Principles document: https://docs.google.com/document/d/1hSytzOmMJVLRVrqUmUSt_E8Ugs15Zojsy5T2YSRKp1s/edit?usp=sharing
