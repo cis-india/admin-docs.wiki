@@ -14,7 +14,7 @@
 
 **Appraisal Process**
 
-1. The appraisal process will start with the appraisee filling out the [Appraisal Form](https://docs.google.com/document/d/1q-9rR4YSejhX69u447KX_9f1YSQdzwqF6hvFmDXeYYk/edit?usp=sharing) and sharing it with the primary appraiser and the secondary appraiser.
+1. The appraisal process will start with the appraisee filling out the [Appraisal Form](https://docs.google.com/document/d/1g9tVn6wL2ex8QO484Cf5aZqZCEdiKp-9bq6oIZyMbzI/edit?usp=sharing) and sharing it with the primary appraiser and the secondary appraiser.
 2. The primary appraiser is typically a member of CIS management who has been the primary supervisor of the appraisee over the appraisal period. The secondary appraiser is also a member of management who was the indirect supervisor of the appraisee over the appraisal period. Where this distinction may not be clear, the primary appraiser can be one who is also expected to to be the appraisee&#39;s supervisor over the upcoming appraisal period. The secondary appraiser shall be nominated in consultation with the primary appraiser.
 3. The primary appraiser and secondary appraisers are to be assigned by the appraisee. The primary appraiser is typically a member of CIS management who has been the primary supervisor of the appraisee over the appraisal period. The secondary appraiser is also a member of management who was the indirect supervisor of the appraisee over the appraisal period. Where this distinction may not be clear, the primary appraiser can be one who is also expected to to be the appraisee&#39;s supervisor over the upcoming appraisal period. The secondary appraiser shall be nominated in consultation with the primary appraiser.
 4. It is imperative for appraisers to be well-versed with the appraisee&#39;s research work over the appraisal period. As a result, in exceptional circumstances, it may not be clear who the secondary appraiser should be. In such circumstances, the primary appraiser shall, in consultation with the appraisee, appoint a peer as the secondary appraiser (&quot;peer appraiser&quot;).
@@ -55,4 +55,5 @@
 11. In the event that a primary appraiser is to stop being the primary supervisor of an appraisee, including upon imminent departure from CIS, during the appraisal period, it is the responsibility of the primary appraiser to conduct and document an appraisal prior to the termination of the supervisory relationship. In the event this is not done, the new primary appraiser shall rely on the appraisee&#39;s self-assessment of the work until the change in supervisory relationship, and this shall be treated as if it was the previous primary appraiser&#39;s appraisal.
 
 Find the Appraisal Form here: https://docs.google.com/document/d/1g9tVn6wL2ex8QO484Cf5aZqZCEdiKp-9bq6oIZyMbzI/edit?usp=sharing
+
 Find the Parameters and Principles document here: https://docs.google.com/document/d/1I7RJE5AvwuchOzglzuS5DwCHwiv4T9a-5PW8ciot1g8/edit?usp=sharing
