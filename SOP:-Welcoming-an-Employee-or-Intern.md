@@ -38,13 +38,13 @@ For employees, the administrator and concerned project head will allow access to
   <tr>
    <td>Mailing lists
    </td>
-   <td><em>staff</em>: sunil [at] cis-india.org, gurshabad [at] cis-india.org
+   <td><em>staff</em>: gurshabad [at] cis-india.org
 <p>
-<em>staff-misc</em>: sunil [at] cis-india.org, gurshabad [at] cis-india.org
+<em>staff-misc</em>: gurshabad [at] cis-india.org
 <p>
 <em>core</em>: sumandro [at] cis-india.org, gurshabad [at] cis-india.org
 <p>
-<em>a2k </em>(if applicable): sunil [at] cis-india.org
+<em>a2k </em>(if applicable): gurshabad [at] cis-india.org
    </td>
   </tr>
   <tr>
@@ -62,7 +62,7 @@ For employees, the administrator and concerned project head will allow access to
 </table>
 
 
-Additionally, the employee may be provided rights to publish on the CIS website (contact: sumandro [at] cis-india.org) and CIS' Twitter (contact: ambika [at] cis-india.org).
+Additionally, the employee may be provided rights to publish on the CIS website (contact: sumandro [at] cis-india.org) and CIS' Twitter (contact: pranav [at] cis-india.org).
 
 **Business Card** - The project head will ask the new employee to give their name, designation, CIS email ID, and phone number to the Office Assistant, who will then get the business cards printed.  
 
