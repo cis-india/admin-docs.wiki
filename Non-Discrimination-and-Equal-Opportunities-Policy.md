@@ -7,7 +7,7 @@
   * the Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act, 1989;
   * the Sexual Harassment of Women at the Workplace (Prevention, Prohibition and Redressal) Act, 2013;
   * Sections 354 and 509 of the Indian Penal Code, 1860; and,
-  * the Persons with Disabilities (Equal Opportunities, Protection of Rights and Full Participation) Act, 1995.
+* the Persons with Disabilities (Equal Opportunities, Protection of Rights and Full Participation) Act, 1995.
 
 ## Non-discrimination
 
@@ -24,3 +24,6 @@
 ## Diversity Committee
 
 The Interim Diversity Committee of CIS is comprised of:
+1. Pallavi Bedi
+1. Torsha Sarkar
+1. Gurshabad Grover
