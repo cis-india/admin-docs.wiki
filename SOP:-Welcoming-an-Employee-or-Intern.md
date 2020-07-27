@@ -121,6 +121,7 @@ On the first day of their joining, every intern should be assigned to a full-tim
 * Inform the intern of a person to contact (currently Gurshabad) with any questions/concerns if their supervisor is traveling/unavailable
 * Send information about the intern’s supervisor to the person in charge of the Internship Tracker sheet (karan [at] cis-india.org).
 * Send information about internship details (join date, end date) to the relevant Director managing the project under which the intern will be working.
+* Inform the Internal Committee (IC) point of contact (currently Divyank - divyank [at] cis-india.org) that an intern has joined. This is for conducting PoSH briefings.
 
 
 **Induction Programme**
