@@ -123,6 +123,6 @@ Hereinafter, this committee is referred to as the complaint resolution committee
 
 ## Sources for some parts of the code of conduct (all under CC)
 
-Obvious Playbook: Code of Conduct
-Geek Feminism Wiki: Code of conduct evaluations
-WikiConference India 2016/Code of Conduct
+* Obvious Playbook: Code of Conduct
+* Geek Feminism Wiki: Code of conduct evaluations
+* WikiConference India 2016/Code of Conduct
