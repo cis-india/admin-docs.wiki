@@ -99,7 +99,7 @@ Hereinafter, this committee is referred to as the complaint resolution committee
 
 6. The CRC will proceed in the following steps:
 
-* ssessment of prior communication
+* Assessment of prior communication
 * Collection of evidence (the CRC may choose to reach out to either the complainant or respondent for any clarifications if necessary)
 * Preparation of a report analyzing the complaint along with recommendations.
 
@@ -121,7 +121,7 @@ Hereinafter, this committee is referred to as the complaint resolution committee
 
 12. The report is confidential and meant for internal circulation only, and shall not be shared by either party or the MT with any third parties, either within the organization or outside, or published in any media.
 
-Sources for some parts of the code of conduct (all under CC)
+## Sources for some parts of the code of conduct (all under CC)
 
 Obvious Playbook: Code of Conduct
 Geek Feminism Wiki: Code of conduct evaluations
