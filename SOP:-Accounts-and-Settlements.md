@@ -69,8 +69,8 @@ For the purposes of the reimbursement of expenditure incurred as part of work (i
 The Project Director must grant the approval of the verified reimbursement claim within three working days of receiving the request from the Bangalore Office accounts team. Approvals must be updated in the reimbursement tracking sheet by the accounts team or Project Director. 
 
 5. **Preparation and Signing of Voucher**
-    1. Upon receiving approval from the Project Director, the vouchers must be prepared by the Bangalore Office accounts team and signature on verification must be obtained from the Bangalore Office Programme Manager within two working days.
-    2. Completion of these processes must be updated in the reimbursement tracking sheet by the accounts team or Programme Manager. 
+    1. Upon receiving approval from the Project Director, the vouchers must be prepared by the Bangalore Office accounts team and signature on verification must be obtained from the Bangalore Office Senior staff member within two working days.
+    2. Completion of these processes must be updated in the reimbursement tracking sheet by the accounts team or Senior staff member. 
     3. The Executive Director will sign off on all vouchers once a month.
 
 6. **Uploading of NEFT and authorisation by signatories**
