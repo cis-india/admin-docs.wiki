@@ -59,29 +59,29 @@ Other general guidelines for employees and staff include:
 
 The aim of the redressal policy is for CIS to attain a resolution to the complaint while ensuring safety, dignity and respect for the complainant; and proportionality and due process for the respondent. 
 
-If you have any questions regarding the policy, its enforcement, or want to report a violation of this code, please reach out to your manager. If the violation relates to the conduct of your manager/director, please reach out to any member of the management team who you are comfortable with. If the person who behaved improperly (as per this code) is on the management team or has associated conflicts of interest, they will be asked to recuse themselves from handling the incident.
+If you have any questions regarding the policy, its enforcement, or want to report a violation of this code, please reach out to your supervisor. If the violation relates to the conduct of your supervisor/director, please reach out to any member of the senior staff who you are comfortable with. If the person who behaved improperly (as per this code) is on the senior staff or has associated conflicts of interest, they will be asked to recuse themselves from handling the incident.
 
-When a member of the management team receives a complaint from you, they will (in this order):
+When a member of the senior staff receives a complaint from you, they will (in this order):
 
 
-* (optionally) select fellow management team member(s), with your consent, to assist them resolve the complaint
+* (optionally) select fellow senior staff member(s), with your consent, to assist them resolve the complaint
 * discuss the issue with you in a safe, quiet and private space
 * brainstorm steps that can remedy the violation
 * take notes, with your consent, of what you share
 * separately speak with the person(s) against whom the complaint is lodged to share the contents of your complaint with them
 * decide appropriate remedies, and ask the respondent to comply with the said steps 
 
-Note that if the incident and reported behaviour took place in front of multiple individuals, the management team member who receives the complaint can use their discretion (with discussion with you) and not reveal your identity to the respondent.
+Note that if the incident and reported behaviour took place in front of multiple individuals, the senior staff member who receives the complaint can use their discretion (with discussion with you) and not reveal your identity to the respondent.
 
-If a resolution to the complaint cannot be met through this process for any reason whatsoever, the manager/director who received the complaint will report it to the management team with your consent. The management team will set up a complaint resolution committee (CRC), for which a suggested terms of reference and procedure is given in Annexure 1 of this document. While the CRC is addressing the complaint, the management team may institute proportionate interim measures as may be requested by you.
+If a resolution to the complaint cannot be met through this process for any reason whatsoever, the supervisor/director who received the complaint will report it to the senior staff with your consent. The senior staff will set up a complaint resolution committee (CRC), for which a suggested terms of reference and procedure is given in Annexure 1 of this document. While the CRC is addressing the complaint, the senior staff may institute proportionate interim measures as may be requested by you.
 
 The underpinning motivation for outlining two sets of procedures is the acknowledgment that setting up a CRC may be bureaucratic and time-consuming. We stress that the aim of the policy and processes (with or without a CRC) is still complete redressal and resolution of the complaint. 
 
-All documents collected/prepared by management team members for the resolution of such complaints will be kept strictly confidential.
+All documents collected/prepared by senior staff members for the resolution of such complaints will be kept strictly confidential.
 
 ## ANNEXURE 1: TERMS OF REFERENCE FOR COMPLAINT RESOLUTION COMMITTEE (CRC)
 
-1. Through these terms of reference (ToR), the Management Team sets up a committee of the following members:
+1. Through these terms of reference (ToR), the senior staff sets up a committee of the following members:
 [...]
 [...]
 [...]
