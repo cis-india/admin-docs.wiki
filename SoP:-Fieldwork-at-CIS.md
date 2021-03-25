@@ -25,7 +25,7 @@ The ethical research guidelines requires CIS staff and consultants to consider a
 4. Ensuring that the identity and identifying information of the participant (if not already in the public domain) is destroyed at the end of the project, unless the individual has consented to otherwise.
 5. Personally identifiable information, and sensitive information in particular, should only be obtained if necessary. 
 6. Specific ethical guidelines should be devised in case the research involves marginalised and vulnerable groups, including but not limited to intersections of race, religion, caste, class, gender and sexual identity, bodily or technical ability and language. 	
-    *   If deemed necessary by the project manager, a research advisory board should be constituted to advise on the ethical guidelines and principles of research. 
+    *   If deemed necessary by the senior staff member, a research advisory board should be constituted to advise on the ethical guidelines and principles of research. 
 7. If consent has not properly been obtained or lost at a later stage, the data cannot be used and must be properly erased. 
 8. If the terms of the use of the data and quotes, which includes the project aims and outputs, change at a stage following data collection, then consent must be obtained again for those purposes. 
 
