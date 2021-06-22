@@ -73,7 +73,8 @@ When a member of the senior staff receives a complaint from you, they will (in t
 
 Note that if the incident and reported behaviour took place in front of multiple individuals, the senior staff member who receives the complaint can use their discretion (with discussion with you) and not reveal your identity to the respondent.
 
-If a resolution to the complaint cannot be met through this process for any reason whatsoever, the supervisor/director who received the complaint will report it to the senior staff with your consent. The senior staff will set up a complaint resolution committee (CRC), for which a suggested terms of reference and procedure is given in Annexure 1 of this document. While the CRC is addressing the complaint, the senior staff may institute proportionate interim measures as may be requested by you.
+If a resolution to the complaint cannot be met through this process (for any reason whatsoever), the supervisor/director who received the complaint will report it to the senior staff with your consent. The senior staff will then set up a complaint resolution committee (CRC). The complainant is also entitled to ask that their complaint be referred to a CRC. While the CRC is addressing the complaint, the senior staff may institute proportionate interim measures as may be requested by you. A template for terms of reference and procedure is given in Annexure 1 of this document.
+
 
 The underpinning motivation for outlining two sets of procedures is the acknowledgment that setting up a CRC may be bureaucratic and time-consuming. We stress that the aim of the policy and processes (with or without a CRC) is still complete redressal and resolution of the complaint. 
 
