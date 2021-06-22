@@ -91,36 +91,38 @@ Hereinafter, this committee is referred to as the complaint resolution committee
 
 2. The scope of CRC is limited to investigate and produce recommendations on the allegations raised by [the complainant] on [date].
 
-3. The CRC is only authorised to investigate the complaint of professional misconduct and matters immediately incidental thereto. The CRC will not investigate complaints or allegations of any other nature, or those made against any other individual. If any such complaints or allegations are received by the CRC in its course of investigation, the CRC must inform the MT of the same in writing. The CRC must refrain itself from investigation or any other actions on such complaints or allegations.
+3. The CRC is only authorised to investigate the complaint of professional misconduct and matters immediately incidental thereto. The CRC will not investigate complaints or allegations of any other nature, or those made against any other individual. If any such complaints or allegations are received by the CRC in its course of investigation, the CRC must inform the senior staff of the same in writing. The CRC must refrain itself from investigation or any other actions on such complaints or allegations.
 
-4. The final recommendations of the CRC will be binding on the MT. The MT will be responsible for implementing the recommendations made by the CRC.
+4. The final recommendations of the CRC will be binding on the senior staff. The senior staff will be responsible for implementing the recommendations made by the CRC.
 
 
-5. The MT shall be responsible for the implementation of the final recommendations made by the CRC within a period of 15 working days.
+5. The senior staff shall be responsible for the implementation of the final recommendations made by the CRC within a period of 15 working days.
 
 6. The CRC will proceed in the following steps:
 
 * Assessment of prior communication
-* Collection of evidence (the CRC may choose to reach out to either the complainant or respondent for any clarifications if necessary)
-* Preparation of a report analyzing the complaint along with recommendations.
+* Collection of evidence
+* Collection of statements from the complainant and respondent
+* Preparation of a report analyzing the complaint along with recommendations
+* Circulation of report to the senior staff, complainant and respondent 
 
 
-7. The CRC, on completion of the inquiry process, shall circulate a report on its observations and recommendations with the MT. Members of the MT who do not form a part of the CRC shall deliberate on the same, and share with the CRC any clarifications/ disagreements within 3 working days.
+7. The CRC, on completion of the inquiry process, shall circulate a report on its observations and recommendations with the senior staff, complainant and respondent. Members of the senior staff who do not form a part of the CRC, the complainant and resopndent shall deliberate on the same, and share with the CRC any clarifications/ disagreements within 3 working days.
 
 
-8. The CRC may choose to accept/ reject feedback from the MT, and will send a final report to the MT within two working days from the receipt of feedback from the MT.
+8. The CRC may choose to accept/reject feedback from these parties, and will send a final report to the senior staff within two working days from the receipt of feedback from the senior staff.
 
 
-9. The recommendations of the CRC, contained in its final report, shall be binding on the MT.
+9. The recommendations of the CRC, contained in its final report, shall be binding on the senior staff.
 
 
-10. Once the final report has been received by the MT, the same shall be shared with the complainant and respondent.
+10. Once the final report has been received by the senior staff, the same shall be shared with the complainant and respondent.
 
 
-11. The MT is responsible for the implementation of the same within a stipulated time period of 15 working days. The MT is the sole body responsible for the enforcement of the report and parties should approach the MT for implementation-related concerns. Note that failure on the part of the respondent to comply with the MT’s directions may lead to further disciplinary action, including termination of employment or consultancy contract.
+11. The senior staff is responsible for the implementation of the same within a stipulated time period of 15 working days. The senior staff is the sole body responsible for the enforcement of the report and parties should approach the senior staff for implementation-related concerns. Note that failure on the part of the respondent to comply with the senior staff’s directions may lead to further disciplinary action, including termination of employment or consultancy contract.
 
 
-12. The report is confidential and meant for internal circulation only, and shall not be shared by either party or the MT with any third parties, either within the organization or outside, or published in any media.
+12. The report is confidential and meant for internal circulation only, and shall not be shared by either party or the senior staff with any third parties, either within the organization or outside, or published in any media.
 
 ## Sources for some parts of the code of conduct (all under CC)
 
