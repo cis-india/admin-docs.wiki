@@ -67,22 +67,26 @@ The evaluation and selection procedure is concerned with securing relevant infor
 
 ### 2.4.2. Selection Procedure
 
-**Shortlisting and screening through CV and writing samples**
+**2.4.2.1 Shortlisting and screening through CV and writing samples**
+
 The initial screening can be done on the basis of the applicant’s education, experience, skills, interests, and availability for the job. 
 
-**2. Interviews**
+**2.4.2.2 Interviews**
+
 Interviews enable the recruitment team to assess the candidate directly on their job knowledge and behaviour in a conversation.  The hiring team should attempt to secure the maximum amount of information from the candidate concerning their suitability for the job under consideration.
 
 Depending on the grade/band of the person being hired, the number of interviews and the panel for the interviews is determined. The recruitment panel should include the intended immediate supervisor of the applicant. Other panel members may include individuals in the intended chain of command, or peers in the team for which the opening is for. Multiple persons at CIS can have a single interview with candidates as well. For building interviewing capacity across the organisation, it is encouraged that Research/Program Leads and Senior Researchers (or those at equivalent positions) involve researchers/program officers from the team in interviews.
 
-**Task / Written test**
+**2.4.2.3 Task / Written test**
 
 A written test or task can also be set to assess (i) writing and analytical capabilities, along with a test of methodology for researchers, (ii) capacities for technical roles, (iii) problem solving and administration skills for roles in senior or admin roles, etc. If the task is expected to take a substantial amount of time for candidates to complete, the hiring manager should initiate an internal discussion among senior staff members to explore whether a honorarium should be explored for candidates expected to complete the task.
 
-**Reference Check **
+**2.4.2.4 Reference Check **
+
 This procedure places reliance on the evaluation from candidates’ managers and peers associated with them in previous jobs/assignments/education. The references can be asked about research and communication skills, competency in the area of work, history of conduct, etc. A reference check is optional, and should be carried out by the Senior Researcher/Program Lead with the listed references by email or by telephone. 
 
-**Final selection**
+**2.4.2.5 Final selection**
+
 After the approval by the Program Director, the decision is to be communicated to the candidate. 
 
 ## 2.5. Offer
