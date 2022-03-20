@@ -18,9 +18,9 @@ Please be conscious of what readers/publishers of each type of output may expect
 2. **Drafting**:
     1. **Writing:** As CIS has different people working on a document, the document should be drafted on Google docs and a link should be shared with every person who is working on it and reviewing the document.
     2. **Naming:** The document must be named in such a way that the output can be as easily identifiable as possible. Hence Google doc should be named as follows **(Type of Output) (Short title of document) (date last worked on)**. Eg. a case study on AI in Governance can be named as ‘Case study - AI in  Governance - date last worked on’. _**Please note** the importance of mentioning an appropriate title, as well as the date: as we have several documents floating around, and in the future, whenever we need to pull up the most up-to-date, having the date in the title is the easiest way of identifying the relevant document._ 
-    3. **Template:** There are currently two templates available for use: The template for [Reports/ Policy Briefs ](https://docs.google.com/document/d/19nm5dtiii4dKcDlSi0SyXi797fuTG2AL-XewJrF5sRc/edit)and [Concept Notes](https://docs.google.com/document/d/1EUT6vqUajJeXxtvbvBRInu8VVl058AJj4EGKa7jrvzo/edit) are hyperlinked here. As more are institutionally designed, they will be added in the template folder. 
+    3. **Template:** There are currently two templates available for use: The template for [Reports/ Policy Briefs ](https://docs.google.com/document/d/1Zz3ktTN4GaBpaBBbHN8tswg4nQiMOVdVPF4_cw8I5Xs/edit?usp=sharing)and [Concept Notes](https://docs.google.com/document/d/17y7QS0arKh48kegQRiaz2tjdtYmh3VaDLbe9vSOiN34/edit?usp=sharing) are hyperlinked here. As more are institutionally designed, they will be added in the template folder. 
 
-         The other best practices as well as the templates can be found in this        folder-  [Policies and Guidelines](https://drive.google.com/open?id=1tYKKbX3pMKAh2OGjjnAaDd_Qo6mFORoQ)
+         The other best practices as well as the templates can be found in this        folder-  [Templates](https://drive.google.com/drive/folders/1BsEJCSGDkyZoeKdGHnhZCvaGweEdWE-B?usp=sharing)
 
     4. **Template Guide**
         1. Please make a copy of the existing template to use it 
