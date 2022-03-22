@@ -94,12 +94,7 @@ With the exception of flight costs and travel to and from airport, any reimburse
 **NB:** If the expenditure was made in a foreign currency and reimbursement is being claimed in INR, then the exchange rate prevailing at the time of the currency exchange should be considered. The applicant should produce a receipt for the same.Applicants are encouraged to exchange money beforehand rather than at the airport as there is a good chance of getting a better rate.
 
 
-# **Part IV: COVID protocols**
-
-TBC
-
-
-# **Part V: Forms**
+# **Appendix: Forms**
 
 The format of Form A can be found here: [https://goo.gl/8QqAuq](https://goo.gl/8QqAuq)
 
