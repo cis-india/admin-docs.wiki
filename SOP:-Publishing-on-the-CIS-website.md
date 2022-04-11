@@ -3,7 +3,7 @@
 
 Please follow the guidelines in the document if you intend to publish an output on the CIS website. This SOP restricts itself to outputs for which the CIS website is the first venue of publication. This includes blogposts, policy briefs, policy submissions, white papers, research papers, and other such authored publications.
 
-In case you have been quoted in a newspaper/magazine article, please send an email to staff@cis-india.org
+In case you have been quoted in a newspaper/magazine article, please send an email to staff-misc@cis-india.org
 
 **Before publishing**
 
