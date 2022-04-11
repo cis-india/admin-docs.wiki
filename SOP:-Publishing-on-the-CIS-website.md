@@ -40,10 +40,10 @@ To publish on the CIS [website](https://cis-india.org/),
 
 **After publishing**
 
-Send an email to [staff@cis-india.org](mailto:staff@cis-india.org) giving a brief background of the output, the names of the authors, contributors, and editors of the report.
+Send an email to [staff-misc@cis-india.org](mailto:staff-misc@cis-india.org) giving a brief background of the output, the names of the authors, contributors, and editors of the report.
 
 A tweet will be auto-posted from the @cis_india account after a post is publicly published on the CIS website. Feel free to use Tweetdeck to post a more descriptive tweet thread.
 
 **Additional notes**
 
-In the exceptional circumstances that you are unable to directly upload the output to the website, or if there are other problems, please inform Gurshabad <[gurshabad@cis-india.org](mailto:gurshabad@cis-india.org)>, or Pranav <[pranav@cis-india.org](mailto:pranav@cis-india.org)>.
+In the exceptional circumstances that you are unable to directly upload the output to the website, or if there are other problems, please inform Pranav <[pranav@cis-india.org](mailto:pranav@cis-india.org)>.
