@@ -29,7 +29,7 @@ For the purposes of the reimbursement of expenditure incurred as part of work (i
 
 
 
-1. The upper cap is to be claimed as an advance before the applicant travels on each mission. In order to claim this amount, the applicant must write an e-mail to the supervisor copying the accounts team at least 15 days prior to travel. In general, advances should be claimed only for foreign travel ,unless it is approved by the Senior Staff team for domestic travel also.
+1. The upper cap is to be claimed as an advance before the applicant travels on each mission. In order to claim this amount, the applicant must write an e-mail to the supervisor copying the accounts team at least 15 days prior to travel. In general, advances should be claimed only for foreign travel, unless it is approved by the Senior Staff team for domestic travel also.
 2. The supervisor must give approval as soon as possible, latest within 7 working days(Monday-Friday, not including designated office holidays) of receiving the request.
 3. The Bangalore Office accounts team is responsible for ensuring that the requisite amount is uploaded onto a travel card.
 4. In case (if the applicant does not give 7 days notice to the Bangalore Office accounts team) the travel card cannot be topped up before the mission, the same amount must be transferred to the applicant's bank account as soon as possible.
